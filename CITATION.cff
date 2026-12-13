@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: If you use this workflow, please cite it and the relevant third-party software
+  listed in REFERENCES.md. In particular, credit MOFBuilder and MOFChecker.
+title: A computational screening workflow for MOF functionalisation for carbon capture
+type: software
+authors:
+- family-names: Håheimsnes
+  given-names: Kaia
+abstract: Research workflow for computational generation, validation, relaxation,
+  energy screening and carbon dioxide adsorption of functionalised UiO-66.
+keywords:
+- metal-organic frameworks
+- UiO-66
+- carbon capture
+- computational screening
+references:
+- type: article
+  title: 'MOFBuilder: automated end-to-end modeling of MOF dynamics for high-throughput
+    screening'
+  authors:
+  - family-names: Li
+    given-names: C.
+  - family-names: Ahlquist
+    given-names: M. S. G.
+  year: 2026
+  journal: npj Computational Materials
+  volume: 12
+  doi: 10.1038/s41524-026-02086-x
+- type: article
+  title: 'MOFChecker: a package for validating and correcting metal–organic framework
+    (MOF) structures'
+  authors:
+  - family-names: Jin
+    given-names: X.
+  - family-names: Jablonka
+    given-names: K. M.
+  - family-names: Moubarak
+    given-names: E.
+  - family-names: Li
+    given-names: Y.
+  - family-names: Smit
+    given-names: B.
+  year: 2025
+  journal: Digital Discovery
+  volume: 4
+  issue: 6
+  start: 1560
+  end: 1569
+  doi: 10.1039/d5dd00109a

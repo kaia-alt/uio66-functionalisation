@@ -1,0 +1,11 @@
+# Dependency inventory only; NOT a tested lockfile. Confirm original distributions and versions.
+ase
+mace-torch==0.3.16
+torch
+numpy
+pandas
+matplotlib
+rdkit
+pymatgen
+mofchecker
+# MOFBuilder: install from the original verified distribution/source.
